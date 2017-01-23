@@ -1,8 +1,8 @@
 Welcome to the vera_KeenVent_ecobee wiki!
 ## Set Up
 1. Apps>Develop apps>Luup files
-       Upload D_KeenVent.xml
-       Upload D_KeenVent.json
+'Upload D_KeenVent.xml
+Upload D_KeenVent.json'
 ---
 ## Steps
 1. Devices>+ Add Device
