@@ -18,6 +18,7 @@ Welcome to the vera_KeenVent_ecobee wiki!
      Change device_type: urn:schemas-micasaverde-com:device:KeenVent:1
      Change device_file: D_KeenVent.xml
      Change device_json: D_KeenVent.json
+
 # Notes
 Debugging Mios Vera: http://wiki.micasaverde.com/index.php/Luup_Debugging
 
