@@ -1,9 +1,10 @@
 Welcome to the vera_KeenVent_ecobee wiki!
-# Set Up
+## Set Up
 1. Apps>Develop apps>Luup files
        Upload D_KeenVent.xml
        Upload D_KeenVent.json
-# Steps
+---
+## Steps
 1. Devices>+ Add Device
 2. Generic ZigBee device
 3. Next Next
@@ -18,7 +19,7 @@ Welcome to the vera_KeenVent_ecobee wiki!
      Change device_type: urn:schemas-micasaverde-com:device:KeenVent:1
      Change device_file: D_KeenVent.xml
      Change device_json: D_KeenVent.json
-
+---
 # Notes
 Debugging Mios Vera: http://wiki.micasaverde.com/index.php/Luup_Debugging
 
